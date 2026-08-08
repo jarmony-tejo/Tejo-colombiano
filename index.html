@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Tejo Colombiano</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game">
+  <header>
+    <div>
+      <h1>TEJO</h1>
+      <p>El desafío colombiano</p>
+    </div>
+    <div class="scorebox">Puntos <strong id="score">0</strong></div>
+  </header>
+
+  <section class="hud">
+    <span>Ronda <b id="round">1</b>/5</span>
+    <span>Turno: <b id="turn">Jugador</b></span>
+  </section>
+
+  <canvas id="board"></canvas>
+
+  <section class="controls">
+    <label>Potencia <input id="power" type="range" min="15" max="100" value="55"></label>
+    <button id="throwBtn">LANZAR TEJO</button>
+    <button id="resetBtn" class="secondary">Reiniciar</button>
+  </section>
+  <p id="message">Desliza sobre la cancha para apuntar y luego lanza.</p>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
